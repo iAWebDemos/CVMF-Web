@@ -1,6 +1,6 @@
 {
-  "version": "d08c4a5e9ea9",
-  "actualizado": "28/11/2026 20:52",
+  "version": "2fe726a60bff",
+  "actualizado": "28/11/2026 20:57",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -64,12 +64,13 @@
         "marcador": "3–1",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114",
+        "sede": "Complejo Polideportivo Raúl Fernández Pavón (Brenes)"
       }
     ]
   },
   "equipos": {
-    "actualizado": "28/11/2026 20:52",
+    "actualizado": "28/11/2026 20:57",
     "equipos": [
       {
         "categoria": "Sénior",
