@@ -1,6 +1,6 @@
 {
-  "version": "394e5b20f5bc",
-  "actualizado": "28/11/2026 17:18",
+  "version": "7ca6733fe8d3",
+  "actualizado": "28/11/2026 17:23",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -43,8 +43,7 @@
         "marcador": "2–0",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
-        "sede": "I.E.S. Julio Verne · Central (Sevilla)"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
       },
       {
         "evento": "Union Malagueña – Grimaret CVMF Brenes",
@@ -71,7 +70,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "28/11/2026 17:18",
+    "actualizado": "28/11/2026 17:23",
     "equipos": [
       {
         "categoria": "Sénior",
