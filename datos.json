@@ -1,6 +1,6 @@
 {
-  "version": "427dac0ed48d",
-  "actualizado": "29/11/2026 10:32",
+  "version": "ddbb85f33e9a",
+  "actualizado": "29/11/2026 11:27",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -13,7 +13,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+        "sede": "Pabellon Placido Fernandez Viagas · P1 (Alcalá de Guadaíra)"
       },
       {
         "evento": "F. Cajasol Andalucía Verde – CV Manuel de Falla",
@@ -50,7 +51,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "29/11/2026 10:32",
+    "actualizado": "29/11/2026 11:27",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -283,7 +284,7 @@
           },
           {
             "pos": "4",
-            "equipo": "C.V. El Ruedo Arahal_A",
+            "equipo": "Kairós",
             "pts": "5",
             "pj": "3",
             "pg": "2",
@@ -294,6 +295,28 @@
           },
           {
             "pos": "5",
+            "equipo": "C.V. El Ruedo Arahal_A",
+            "pts": "5",
+            "pj": "3",
+            "pg": "2",
+            "pp": "1",
+            "sf": "4",
+            "sc": "2",
+            "club": false
+          },
+          {
+            "pos": "6",
+            "equipo": "C.V. El Ruedo Arahal_B",
+            "pts": "5",
+            "pj": "4",
+            "pg": "1",
+            "pp": "3",
+            "sf": "2",
+            "sc": "7",
+            "club": false
+          },
+          {
+            "pos": "7",
             "equipo": "Sitting Volley Sevilla",
             "pts": "4",
             "pj": "3",
@@ -304,18 +327,7 @@
             "club": false
           },
           {
-            "pos": "6",
-            "equipo": "C.V. El Ruedo Arahal_B",
-            "pts": "4",
-            "pj": "3",
-            "pg": "1",
-            "pp": "2",
-            "sf": "2",
-            "sc": "5",
-            "club": false
-          },
-          {
-            "pos": "7",
+            "pos": "8",
             "equipo": "CV Utrera",
             "pts": "4",
             "pj": "4",
@@ -323,17 +335,6 @@
             "pp": "4",
             "sf": "0",
             "sc": "8",
-            "club": false
-          },
-          {
-            "pos": "8",
-            "equipo": "Kairós",
-            "pts": "3",
-            "pj": "2",
-            "pg": "1",
-            "pp": "1",
-            "sf": "2",
-            "sc": "2",
             "club": false
           },
           {
@@ -367,7 +368,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+          "sede": "Pabellon Placido Fernandez Viagas · P1 (Alcalá de Guadaíra)"
         },
         "proximos": [
           {
@@ -378,7 +380,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+            "sede": "Pabellon Placido Fernandez Viagas · P1 (Alcalá de Guadaíra)"
           },
           {
             "evento": "Palestra C.V. – Mgs Seguros CVMF Brenes",
