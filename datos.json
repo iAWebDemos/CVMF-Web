@@ -1,6 +1,6 @@
 {
-  "version": "a94ec218bb76",
-  "actualizado": "30/11/2026 02:17",
+  "version": "a2df7b3448ba",
+  "actualizado": "30/11/2026 02:22",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -43,7 +43,8 @@
         "marcador": "3–1",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114",
+        "sede": "Complejo Polideportivo Raúl Fernández Pavón (Brenes)"
       },
       {
         "evento": "Mgs Seguros CVMF Brenes – CV Alcores",
@@ -69,7 +70,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "30/11/2026 02:17",
+    "actualizado": "30/11/2026 02:22",
     "equipos": [
       {
         "categoria": "Sénior",
