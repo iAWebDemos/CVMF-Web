@@ -1,29 +1,20 @@
 {
-  "version": "d77e78bab60e",
-  "actualizado": "01/12/2026 22:07",
+  "version": "3c06fc58663e",
+  "actualizado": "01/12/2026 22:12",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
     "eventos": [
       {
-        "evento": "C.D. Adriano – CV Manuel de Falla",
+        "evento": "F. Cajasol Andalucía Verde – CV Manuel de Falla",
         "categoria": "Cadete",
-        "competicion": "Cadete masculino Sevilla Liga Provincial · Jornada 9",
-        "fecha": "04/12/2026 · 20:00",
+        "competicion": "Cadete femenino Sevilla Liga Provincial · Jornada 8",
+        "fecha": "05/12/2026 · 11:30",
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115"
-      },
-      {
-        "evento": "Mairena Voley Club – CV Manuel de Falla",
-        "categoria": "Juvenil",
-        "competicion": "Juvenil masculino Sevilla Liga Provincial · Jornada 8",
-        "fecha": "12/12/2026 · 16:00",
-        "marcador": "",
-        "estado": "next",
-        "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59",
+        "sede": "C.D. Mun. Montequinto · P1 (Dos Hermanas)"
       },
       {
         "evento": "Palestra C.V. – Mgs Seguros CVMF Brenes",
@@ -36,15 +27,15 @@
         "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
       },
       {
-        "evento": "CV Manuel de Falla – Mairena Voley Club",
-        "categoria": "Juvenil",
-        "competicion": "Juvenil masculino Sevilla Liga Provincial · Jornada 7",
-        "fecha": "28/11/2026 · 11:00",
-        "marcador": "3–1",
+        "evento": "CD Arboleda Celeste – CV Manuel de Falla",
+        "categoria": "Cadete",
+        "competicion": "Cadete femenino Sevilla Liga Provincial · Jornada 7",
+        "fecha": "27/11/2026 · 17:00",
+        "marcador": "3–0",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114",
-        "sede": "Complejo Polideportivo Raúl Fernández Pavón (Brenes)"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59",
+        "sede": "Centro Deportivo Alcosa (Sevilla)"
       },
       {
         "evento": "Mgs Seguros CVMF Brenes – CV Alcores",
@@ -56,22 +47,11 @@
         "youtube": "",
         "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
         "sede": "Pabellon Placido Fernandez Viagas · P1 (Alcalá de Guadaíra)"
-      },
-      {
-        "evento": "CV Manuel de Falla – Mairena Voley Club-Mairena Alj",
-        "categoria": "Cadete",
-        "competicion": "Cadete masculino Sevilla Liga Provincial · Jornada 8",
-        "fecha": "29/11/2026 · 12:00",
-        "marcador": "0–3",
-        "estado": "final",
-        "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115",
-        "sede": "Complejo Polideportivo Raúl Fernández Pavón (Brenes)"
       }
     ]
   },
   "equipos": {
-    "actualizado": "01/12/2026 22:07",
+    "actualizado": "01/12/2026 22:12",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -96,325 +76,160 @@
         "sinCompeticion": "Este grupo figura en el horario del club, pero todavía no aparece en la FAV esta temporada."
       },
       {
-        "categoria": "Juvenil",
-        "genero": "Masculino",
-        "variante": "Masculino",
+        "categoria": "Cadete",
+        "genero": "Femenino",
+        "variante": "Femenino",
         "nombre": "CV Manuel de Falla",
-        "competicion": "Juvenil masculino Sevilla Liga Provincial",
+        "competicion": "Cadete femenino Sevilla Liga Provincial",
         "clasificacion": [
           {
             "pos": "1",
-            "equipo": "Kairós",
+            "equipo": "F. Cajasol Andalucía Verde",
             "pts": "21",
             "pj": "7",
             "pg": "7",
             "pp": "0",
             "sf": "21",
-            "sc": "0",
+            "sc": "1",
             "club": false
           },
           {
             "pos": "2",
-            "equipo": "CV Manuel de Falla",
-            "pts": "18",
-            "pj": "7",
-            "pg": "6",
-            "pp": "1",
-            "sf": "18",
-            "sc": "5",
-            "club": true
-          },
-          {
-            "pos": "3",
-            "equipo": "Mairena Voley Club",
-            "pts": "13",
-            "pj": "7",
-            "pg": "4",
-            "pp": "3",
-            "sf": "15",
-            "sc": "12",
-            "club": false
-          },
-          {
-            "pos": "4",
-            "equipo": "CV Utrera",
-            "pts": "10",
-            "pj": "7",
-            "pg": "3",
-            "pp": "4",
-            "sf": "12",
-            "sc": "13",
-            "club": false
-          },
-          {
-            "pos": "5",
-            "equipo": "Kairós Turquesa",
-            "pts": "9",
-            "pj": "7",
-            "pg": "3",
-            "pp": "4",
-            "sf": "11",
-            "sc": "14",
-            "club": false
-          },
-          {
-            "pos": "6",
-            "equipo": "C.D. Adriano",
-            "pts": "7",
-            "pj": "7",
-            "pg": "3",
-            "pp": "4",
-            "sf": "11",
-            "sc": "16",
-            "club": false
-          },
-          {
-            "pos": "7",
-            "equipo": "CV Alcores",
-            "pts": "6",
-            "pj": "7",
-            "pg": "2",
-            "pp": "5",
-            "sf": "8",
-            "sc": "15",
-            "club": false
-          },
-          {
-            "pos": "8",
-            "equipo": "Fundación Cajasol Andalucía",
-            "pts": "0",
-            "pj": "7",
-            "pg": "0",
-            "pp": "7",
-            "sf": "0",
-            "sc": "21",
-            "club": false
-          }
-        ],
-        "proximo": {
-          "evento": "Mairena Voley Club – CV Manuel de Falla",
-          "categoria": "Juvenil",
-          "competicion": "Juvenil masculino Sevilla Liga Provincial · Jornada 8",
-          "fecha": "12/12/2026 · 16:00",
-          "marcador": "",
-          "estado": "next",
-          "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114"
-        },
-        "proximos": [
-          {
-            "evento": "Mairena Voley Club – CV Manuel de Falla",
-            "categoria": "Juvenil",
-            "competicion": "Juvenil masculino Sevilla Liga Provincial · Jornada 8",
-            "fecha": "12/12/2026 · 16:00",
-            "marcador": "",
-            "estado": "next",
-            "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114"
-          },
-          {
-            "evento": "CV Manuel de Falla – CV Alcores",
-            "categoria": "Juvenil",
-            "competicion": "Juvenil masculino Sevilla Liga Provincial · Jornada 9",
-            "fecha": "Por confirmar",
-            "marcador": "",
-            "estado": "next",
-            "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114"
-          }
-        ],
-        "resultados": [
-          {
-            "evento": "CV Manuel de Falla – Mairena Voley Club",
-            "fecha": "28/11/2026 · 11:00",
-            "marcador": "3–1"
-          },
-          {
-            "evento": "CV Alcores – CV Manuel de Falla",
-            "fecha": "21/11/2026 · 11:30",
-            "marcador": "0–3"
-          },
-          {
-            "evento": "CV Manuel de Falla – Kairós Turquesa",
-            "fecha": "07/11/2026 · 11:00",
-            "marcador": "3–0"
-          },
-          {
-            "evento": "CV Manuel de Falla – CV Utrera",
-            "fecha": "31/10/2026 · 10:00",
-            "marcador": "3–0"
-          },
-          {
-            "evento": "Fundación Cajasol Andalucía – CV Manuel de Falla",
-            "fecha": "24/10/2026 · 13:30",
-            "marcador": "0–3"
-          }
-        ]
-      },
-      {
-        "categoria": "Cadete",
-        "genero": "Masculino",
-        "variante": "Masculino",
-        "nombre": "CV Manuel de Falla",
-        "competicion": "Cadete masculino Sevilla Liga Provincial",
-        "clasificacion": [
-          {
-            "pos": "1",
-            "equipo": "Kairós",
-            "pts": "19",
-            "pj": "7",
-            "pg": "6",
-            "pp": "1",
-            "sf": "20",
-            "sc": "4",
-            "club": false
-          },
-          {
-            "pos": "2",
-            "equipo": "CV Alcores",
+            "equipo": "Ceu San Pablo A",
             "pts": "17",
             "pj": "7",
             "pg": "6",
             "pp": "1",
             "sf": "19",
-            "sc": "6",
+            "sc": "5",
             "club": false
           },
           {
             "pos": "3",
-            "equipo": "C.D. Adriano",
-            "pts": "15",
+            "equipo": "CD Arboleda Celeste",
+            "pts": "16",
             "pj": "7",
             "pg": "5",
             "pp": "2",
-            "sf": "16",
+            "sf": "17",
             "sc": "8",
             "club": false
           },
           {
             "pos": "4",
-            "equipo": "Mairena Voley Club-Mairena Alj",
-            "pts": "15",
+            "equipo": "Cash El Barato Villaverde",
+            "pts": "12",
             "pj": "7",
-            "pg": "5",
-            "pp": "2",
-            "sf": "15",
-            "sc": "8",
+            "pg": "4",
+            "pp": "3",
+            "sf": "13",
+            "sc": "9",
             "club": false
           },
           {
             "pos": "5",
-            "equipo": "CV Manuel de Falla",
-            "pts": "9",
+            "equipo": "Encinas Volley C.D.",
+            "pts": "8",
             "pj": "7",
             "pg": "3",
             "pp": "4",
             "sf": "9",
-            "sc": "12",
-            "club": true
+            "sc": "15",
+            "club": false
           },
           {
             "pos": "6",
-            "equipo": "CV Utrera",
-            "pts": "8",
-            "pj": "8",
-            "pg": "3",
-            "pp": "5",
-            "sf": "11",
-            "sc": "18",
-            "club": false
-          },
-          {
-            "pos": "7",
-            "equipo": "Palestra C.V.",
-            "pts": "7",
-            "pj": "7",
-            "pg": "2",
-            "pp": "5",
-            "sf": "9",
-            "sc": "16",
-            "club": false
-          },
-          {
-            "pos": "8",
-            "equipo": "Sitting Volley Sevilla",
+            "equipo": "C.V. Xtrem Espartinas",
             "pts": "6",
             "pj": "7",
             "pg": "2",
             "pp": "5",
-            "sf": "10",
-            "sc": "17",
+            "sf": "8",
+            "sc": "16",
             "club": false
           },
           {
-            "pos": "9",
-            "equipo": "Fundación Cajasol Andalucía",
-            "pts": "0",
+            "pos": "7",
+            "equipo": "C.V. Hpr Los Palacios",
+            "pts": "3",
+            "pj": "7",
+            "pg": "1",
+            "pp": "6",
+            "sf": "3",
+            "sc": "19",
+            "club": false
+          },
+          {
+            "pos": "8",
+            "equipo": "CV Manuel de Falla",
+            "pts": "1",
             "pj": "7",
             "pg": "0",
             "pp": "7",
-            "sf": "1",
+            "sf": "4",
             "sc": "21",
-            "club": false
+            "club": true
           }
         ],
         "proximo": {
-          "evento": "C.D. Adriano – CV Manuel de Falla",
+          "evento": "F. Cajasol Andalucía Verde – CV Manuel de Falla",
           "categoria": "Cadete",
-          "competicion": "Cadete masculino Sevilla Liga Provincial · Jornada 9",
-          "fecha": "04/12/2026 · 20:00",
+          "competicion": "Cadete femenino Sevilla Liga Provincial · Jornada 8",
+          "fecha": "05/12/2026 · 11:30",
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59",
+          "sede": "C.D. Mun. Montequinto · P1 (Dos Hermanas)"
         },
         "proximos": [
           {
-            "evento": "C.D. Adriano – CV Manuel de Falla",
+            "evento": "F. Cajasol Andalucía Verde – CV Manuel de Falla",
             "categoria": "Cadete",
-            "competicion": "Cadete masculino Sevilla Liga Provincial · Jornada 9",
-            "fecha": "04/12/2026 · 20:00",
+            "competicion": "Cadete femenino Sevilla Liga Provincial · Jornada 8",
+            "fecha": "05/12/2026 · 11:30",
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59",
+            "sede": "C.D. Mun. Montequinto · P1 (Dos Hermanas)"
           },
           {
-            "evento": "Palestra C.V. – CV Manuel de Falla",
+            "evento": "CV Manuel de Falla – Encinas Volley C.D.",
             "categoria": "Cadete",
-            "competicion": "Cadete masculino Sevilla Liga Provincial · Jornada 10",
+            "competicion": "Cadete femenino Sevilla Liga Provincial · Jornada 9",
             "fecha": "Por confirmar",
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59"
           }
         ],
         "resultados": [
           {
-            "evento": "CV Manuel de Falla – Mairena Voley Club-Mairena Alj",
-            "fecha": "29/11/2026 · 12:00",
-            "marcador": "0–3"
-          },
-          {
-            "evento": "CV Alcores – CV Manuel de Falla",
-            "fecha": "20/11/2026 · 17:45",
+            "evento": "CD Arboleda Celeste – CV Manuel de Falla",
+            "fecha": "27/11/2026 · 17:00",
             "marcador": "3–0"
           },
           {
-            "evento": "CV Manuel de Falla – Kairós",
-            "fecha": "07/11/2026 · 09:30",
+            "evento": "C.V. Hpr Los Palacios – CV Manuel de Falla",
+            "fecha": "22/11/2026 · 11:30",
+            "marcador": "3–1"
+          },
+          {
+            "evento": "CV Manuel de Falla – Ceu San Pablo A",
+            "fecha": "07/11/2026 · 11:00",
             "marcador": "0–3"
           },
           {
-            "evento": "CV Manuel de Falla – CV Utrera",
-            "fecha": "01/11/2026 · 12:00",
-            "marcador": "3–0"
+            "evento": "CV Manuel de Falla – F. Cajasol Andalucía Verde",
+            "fecha": "24/10/2026 · 19:00",
+            "marcador": "0–3"
           },
           {
-            "evento": "Fundación Cajasol Andalucía – CV Manuel de Falla",
-            "fecha": "24/10/2026 · 11:30",
-            "marcador": "0–3"
+            "evento": "C.V. Xtrem Espartinas – CV Manuel de Falla",
+            "fecha": "17/10/2026 · 18:00",
+            "marcador": "3–1"
           }
         ]
       },
