@@ -1,6 +1,6 @@
 {
-  "version": "cd14a9b55b2d",
-  "actualizado": "03/12/2026 08:28",
+  "version": "93b1a9739bdb",
+  "actualizado": "03/12/2026 08:32",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -13,7 +13,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13",
+        "sede": "Polideportivo Municipal La Salobreja (Jaén)"
       },
       {
         "evento": "CVMF Brenes Azul – Edm Voleibol Tomares",
@@ -65,12 +66,13 @@
         "marcador": "0–2",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+        "sede": "Pabellon Placido Fernandez Viagas · P1 (Alcalá de Guadaíra)"
       }
     ]
   },
   "equipos": {
-    "actualizado": "03/12/2026 08:28",
+    "actualizado": "03/12/2026 08:32",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -220,7 +222,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13",
+          "sede": "Polideportivo Municipal La Salobreja (Jaén)"
         },
         "proximos": [
           {
@@ -231,7 +234,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13",
+            "sede": "Polideportivo Municipal La Salobreja (Jaén)"
           },
           {
             "evento": "Grimaret CVMF Brenes – C.V. Hpr Los Palacios",
