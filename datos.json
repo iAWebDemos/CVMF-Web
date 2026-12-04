@@ -1,6 +1,6 @@
 {
-  "version": "c664e53968a7",
-  "actualizado": "04/12/2026 05:02",
+  "version": "8056df911a79",
+  "actualizado": "04/12/2026 05:07",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -13,7 +13,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59",
+        "sede": "C.D. Mun. Montequinto · P1 (Dos Hermanas)"
       },
       {
         "evento": "Palestra C.V. – Mgs Seguros CVMF Brenes",
@@ -50,7 +51,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "04/12/2026 05:02",
+    "actualizado": "04/12/2026 05:07",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -178,7 +179,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59",
+          "sede": "C.D. Mun. Montequinto · P1 (Dos Hermanas)"
         },
         "proximos": [
           {
@@ -189,7 +191,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59",
+            "sede": "C.D. Mun. Montequinto · P1 (Dos Hermanas)"
           },
           {
             "evento": "CV Manuel de Falla – Encinas Volley C.D.",
