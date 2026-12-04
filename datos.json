@@ -1,6 +1,6 @@
 {
-  "version": "97244a70b23d",
-  "actualizado": "04/12/2026 13:37",
+  "version": "0bb021f8a65c",
+  "actualizado": "04/12/2026 13:43",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -13,7 +13,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114",
+        "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
       },
       {
         "evento": "Palestra C.V. – Mgs Seguros CVMF Brenes",
@@ -23,7 +24,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+        "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
       },
       {
         "evento": "CV Manuel de Falla – F. Cajasol Andalucía Azul",
@@ -54,7 +56,8 @@
         "marcador": "0–2",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+        "sede": "Pabellon Placido Fernandez Viagas · P1 (Alcalá de Guadaíra)"
       },
       {
         "evento": "CD Dxt10 – CV Manuel de Falla",
@@ -70,7 +73,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "04/12/2026 13:37",
+    "actualizado": "04/12/2026 13:43",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -198,7 +201,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114",
+          "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
         },
         "proximos": [
           {
@@ -209,7 +213,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114",
+            "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
           },
           {
             "evento": "CV Manuel de Falla – CV Alcores",
@@ -521,7 +526,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+          "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
         },
         "proximos": [
           {
@@ -532,7 +538,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+            "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
           },
           {
             "evento": "Mgs Seguros CVMF Brenes – C.V. El Ruedo Arahal_B",
