@@ -1,6 +1,6 @@
 {
-  "version": "bf4abcbc453e",
-  "actualizado": "05/12/2026 01:37",
+  "version": "e75c2a2d8cdd",
+  "actualizado": "05/12/2026 01:42",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -24,7 +24,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+        "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
       },
       {
         "evento": "CD Arboleda Celeste – CV Manuel de Falla",
@@ -51,7 +52,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "05/12/2026 01:37",
+    "actualizado": "05/12/2026 01:42",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -370,7 +371,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+          "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
         },
         "proximos": [
           {
@@ -381,7 +383,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+            "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
           },
           {
             "evento": "Mgs Seguros CVMF Brenes – C.V. El Ruedo Arahal_B",
