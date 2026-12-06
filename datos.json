@@ -1,6 +1,6 @@
 {
-  "version": "ed874e46bbea",
-  "actualizado": "06/12/2026 15:52",
+  "version": "bc56515f5c8a",
+  "actualizado": "06/12/2026 15:57",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -43,12 +43,13 @@
         "marcador": "3–1",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115",
+        "sede": "Centro Deportivo San Jeronimo - Sevilla"
       }
     ]
   },
   "equipos": {
-    "actualizado": "06/12/2026 15:52",
+    "actualizado": "06/12/2026 15:57",
     "equipos": [
       {
         "categoria": "Sénior",
