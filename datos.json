@@ -1,6 +1,6 @@
 {
-  "version": "cbc760671859",
-  "actualizado": "11/12/2026 06:53",
+  "version": "547d21d7c8af",
+  "actualizado": "11/12/2026 06:57",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -13,7 +13,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+        "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
       },
       {
         "evento": "Mgs Seguros CVMF Brenes – CV Alcores",
@@ -23,12 +24,13 @@
         "marcador": "0–2",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+        "sede": "Pabellon Placido Fernandez Viagas · P1 (Alcalá de Guadaíra)"
       }
     ]
   },
   "equipos": {
-    "actualizado": "11/12/2026 06:53",
+    "actualizado": "11/12/2026 06:57",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -69,7 +71,118 @@
         "variante": "Masculino",
         "nombre": "Mgs Seguros CVMF Brenes",
         "competicion": "Alevin masculino Sevilla Liga Provincial",
-        "clasificacion": [],
+        "clasificacion": [
+          {
+            "pos": "1",
+            "equipo": "CV Alcores",
+            "pts": "8",
+            "pj": "4",
+            "pg": "4",
+            "pp": "0",
+            "sf": "8",
+            "sc": "0",
+            "club": false
+          },
+          {
+            "pos": "2",
+            "equipo": "Mgs Seguros CVMF Brenes",
+            "pts": "7",
+            "pj": "4",
+            "pg": "3",
+            "pp": "1",
+            "sf": "6",
+            "sc": "2",
+            "club": true
+          },
+          {
+            "pos": "3",
+            "equipo": "Palestra C.V.",
+            "pts": "7",
+            "pj": "4",
+            "pg": "3",
+            "pp": "1",
+            "sf": "6",
+            "sc": "2",
+            "club": false
+          },
+          {
+            "pos": "4",
+            "equipo": "C.V. El Ruedo Arahal_A",
+            "pts": "7",
+            "pj": "4",
+            "pg": "3",
+            "pp": "1",
+            "sf": "6",
+            "sc": "3",
+            "club": false
+          },
+          {
+            "pos": "5",
+            "equipo": "Kairós",
+            "pts": "7",
+            "pj": "4",
+            "pg": "3",
+            "pp": "1",
+            "sf": "6",
+            "sc": "3",
+            "club": false
+          },
+          {
+            "pos": "6",
+            "equipo": "Sitting Volley Sevilla",
+            "pts": "5",
+            "pj": "4",
+            "pg": "1",
+            "pp": "3",
+            "sf": "3",
+            "sc": "6",
+            "club": false
+          },
+          {
+            "pos": "7",
+            "equipo": "C.V. El Ruedo Arahal_B",
+            "pts": "5",
+            "pj": "4",
+            "pg": "1",
+            "pp": "3",
+            "sf": "2",
+            "sc": "7",
+            "club": false
+          },
+          {
+            "pos": "8",
+            "equipo": "Mairena Voley Club",
+            "pts": "4",
+            "pj": "4",
+            "pg": "0",
+            "pp": "4",
+            "sf": "2",
+            "sc": "8",
+            "club": false
+          },
+          {
+            "pos": "9",
+            "equipo": "CV Utrera",
+            "pts": "4",
+            "pj": "4",
+            "pg": "0",
+            "pp": "4",
+            "sf": "0",
+            "sc": "8",
+            "club": false
+          },
+          {
+            "pos": "10",
+            "equipo": "Fundación Cajasol Andalucía",
+            "pts": "0",
+            "pj": "0",
+            "pg": "0",
+            "pp": "0",
+            "sf": "0",
+            "sc": "0",
+            "club": false
+          }
+        ],
         "proximo": {
           "evento": "Palestra C.V. – Mgs Seguros CVMF Brenes",
           "categoria": "Alevín",
@@ -78,7 +191,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+          "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
         },
         "proximos": [
           {
@@ -89,7 +203,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+            "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
           },
           {
             "evento": "Mgs Seguros CVMF Brenes – C.V. El Ruedo Arahal_B",
