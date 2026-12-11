@@ -1,6 +1,6 @@
 {
-  "version": "0bee7017f7de",
-  "actualizado": "11/12/2026 10:37",
+  "version": "c221d3549ad2",
+  "actualizado": "11/12/2026 10:42",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -33,8 +33,7 @@
         "marcador": "0–2",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
-        "sede": "Pabellon Placido Fernandez Viagas · P1 (Alcalá de Guadaíra)"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
       },
       {
         "evento": "F. Cajasol Andalucía Verde – CV Manuel de Falla",
@@ -50,7 +49,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "11/12/2026 10:37",
+    "actualizado": "11/12/2026 10:42",
     "equipos": [
       {
         "categoria": "Sénior",
