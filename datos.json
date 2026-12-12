@@ -1,6 +1,6 @@
 {
-  "version": "339959635ef8",
-  "actualizado": "12/12/2026 22:52",
+  "version": "40195c9ea67b",
+  "actualizado": "12/12/2026 22:57",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -53,8 +53,7 @@
         "marcador": "2–3",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114",
-        "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1322&vista=calendario&grupo=90&fase=114"
       },
       {
         "evento": "CV Manuel de Falla – F. Cajasol Andalucía Azul",
@@ -70,7 +69,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "12/12/2026 22:52",
+    "actualizado": "12/12/2026 22:57",
     "equipos": [
       {
         "categoria": "Sénior",
