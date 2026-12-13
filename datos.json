@@ -1,10 +1,20 @@
 {
-  "version": "91ea8331527b",
-  "actualizado": "13/12/2026 23:43",
+  "version": "32c32c7a3309",
+  "actualizado": "13/12/2026 23:48",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
     "eventos": [
+      {
+        "evento": "Grimaret CVMF Brenes – C.V. Hpr Los Palacios",
+        "categoria": "Sénior primera",
+        "competicion": "Primera Division Andaluza Masculina · Jornada 11",
+        "fecha": "19/12/2026 · 17:00",
+        "marcador": "",
+        "estado": "next",
+        "youtube": "",
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13"
+      },
       {
         "evento": "C.V. El Ruedo Arahal_A – Mgs Seguros CVMF Brenes",
         "categoria": "Alevín",
@@ -33,7 +43,19 @@
         "marcador": "3–0",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
+        "sede": "Pabellon Placido Fernandez Viagas (Alcalá de Guadaíra)"
+      },
+      {
+        "evento": "CD Otiñar Jaen – Grimaret CVMF Brenes",
+        "categoria": "Sénior primera",
+        "competicion": "Primera Division Andaluza Masculina · Jornada 10",
+        "fecha": "13/12/2026 · 12:00",
+        "marcador": "3–1",
+        "estado": "final",
+        "youtube": "",
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13",
+        "sede": "Polideportivo Municipal La Salobreja (Jaén)"
       },
       {
         "evento": "Mgs Seguros CVMF Brenes – C.V. El Ruedo Arahal_B",
@@ -48,8 +70,208 @@
     ]
   },
   "equipos": {
-    "actualizado": "13/12/2026 23:43",
+    "actualizado": "13/12/2026 23:48",
     "equipos": [
+      {
+        "categoria": "Sénior",
+        "genero": "Masculino",
+        "variante": "Masculino",
+        "nombre": "Grimaret CVMF Brenes",
+        "competicion": "Primera Division Andaluza Masculina",
+        "clasificacion": [
+          {
+            "pos": "1",
+            "equipo": "C.V. Hpr Los Palacios",
+            "pts": "28",
+            "pj": "10",
+            "pg": "10",
+            "pp": "0",
+            "sf": "30",
+            "sc": "7",
+            "club": false
+          },
+          {
+            "pos": "2",
+            "equipo": "Palestra C.V.",
+            "pts": "22",
+            "pj": "10",
+            "pg": "7",
+            "pp": "3",
+            "sf": "24",
+            "sc": "13",
+            "club": false
+          },
+          {
+            "pos": "3",
+            "equipo": "Demax Clinic. Descubre Fuentes",
+            "pts": "21",
+            "pj": "10",
+            "pg": "7",
+            "pp": "3",
+            "sf": "22",
+            "sc": "9",
+            "club": false
+          },
+          {
+            "pos": "4",
+            "equipo": "CV Jerez Verinsur",
+            "pts": "21",
+            "pj": "11",
+            "pg": "7",
+            "pp": "4",
+            "sf": "24",
+            "sc": "17",
+            "club": false
+          },
+          {
+            "pos": "5",
+            "equipo": "Al-Bayyana Roquetas",
+            "pts": "20",
+            "pj": "10",
+            "pg": "7",
+            "pp": "3",
+            "sf": "25",
+            "sc": "16",
+            "club": false
+          },
+          {
+            "pos": "6",
+            "equipo": "Costa del Voley",
+            "pts": "19",
+            "pj": "10",
+            "pg": "7",
+            "pp": "3",
+            "sf": "22",
+            "sc": "15",
+            "club": false
+          },
+          {
+            "pos": "7",
+            "equipo": "CD Otiñar Jaen",
+            "pts": "17",
+            "pj": "11",
+            "pg": "5",
+            "pp": "6",
+            "sf": "21",
+            "sc": "22",
+            "club": false
+          },
+          {
+            "pos": "8",
+            "equipo": "Union Malagueña",
+            "pts": "9",
+            "pj": "10",
+            "pg": "3",
+            "pp": "7",
+            "sf": "15",
+            "sc": "25",
+            "club": false
+          },
+          {
+            "pos": "9",
+            "equipo": "Grimaret CVMF Brenes",
+            "pts": "7",
+            "pj": "10",
+            "pg": "3",
+            "pp": "7",
+            "sf": "12",
+            "sc": "25",
+            "club": true
+          },
+          {
+            "pos": "10",
+            "equipo": "Cva. Cadiz Ad Team Formaciones",
+            "pts": "7",
+            "pj": "10",
+            "pg": "2",
+            "pp": "8",
+            "sf": "13",
+            "sc": "28",
+            "club": false
+          },
+          {
+            "pos": "11",
+            "equipo": "Uda Benalmadena",
+            "pts": "6",
+            "pj": "10",
+            "pg": "2",
+            "pp": "8",
+            "sf": "12",
+            "sc": "27",
+            "club": false
+          },
+          {
+            "pos": "12",
+            "equipo": "Granavoley",
+            "pts": "6",
+            "pj": "10",
+            "pg": "1",
+            "pp": "9",
+            "sf": "12",
+            "sc": "28",
+            "club": false
+          }
+        ],
+        "proximo": {
+          "evento": "Grimaret CVMF Brenes – C.V. Hpr Los Palacios",
+          "categoria": "Sénior primera",
+          "competicion": "Primera Division Andaluza Masculina · Jornada 11",
+          "fecha": "19/12/2026 · 17:00",
+          "marcador": "",
+          "estado": "next",
+          "youtube": "",
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13"
+        },
+        "proximos": [
+          {
+            "evento": "Grimaret CVMF Brenes – C.V. Hpr Los Palacios",
+            "categoria": "Sénior primera",
+            "competicion": "Primera Division Andaluza Masculina · Jornada 11",
+            "fecha": "19/12/2026 · 17:00",
+            "marcador": "",
+            "estado": "next",
+            "youtube": "",
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13"
+          },
+          {
+            "evento": "Grimaret CVMF Brenes – Cva. Cadiz Ad Team Formaciones",
+            "categoria": "Sénior primera",
+            "competicion": "Primera Division Andaluza Masculina · Jornada 12",
+            "fecha": "16/01/2027 · 17:00",
+            "marcador": "",
+            "estado": "next",
+            "youtube": "",
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1368&vista=calendario&grupo=12&fase=13"
+          }
+        ],
+        "resultados": [
+          {
+            "evento": "CD Otiñar Jaen – Grimaret CVMF Brenes",
+            "fecha": "13/12/2026 · 12:00",
+            "marcador": "3–1"
+          },
+          {
+            "evento": "Grimaret CVMF Brenes – Palestra C.V.",
+            "fecha": "28/11/2026 · 17:00",
+            "marcador": "0–3"
+          },
+          {
+            "evento": "Union Malagueña – Grimaret CVMF Brenes",
+            "fecha": "21/11/2026 · 18:30",
+            "marcador": "3–1"
+          },
+          {
+            "evento": "Grimaret CVMF Brenes – Granavoley",
+            "fecha": "14/11/2026 · 13:30",
+            "marcador": "3–0"
+          },
+          {
+            "evento": "Al-Bayyana Roquetas – Grimaret CVMF Brenes",
+            "fecha": "08/11/2026 · 13:00",
+            "marcador": "3–0"
+          }
+        ]
+      },
       {
         "categoria": "Sénior",
         "genero": "Femenino",
