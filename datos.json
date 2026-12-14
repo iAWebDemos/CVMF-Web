@@ -1,6 +1,6 @@
 {
-  "version": "764fa8c47d71",
-  "actualizado": "14/12/2026 15:42",
+  "version": "e3b34d0403b0",
+  "actualizado": "14/12/2026 15:48",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -23,13 +23,12 @@
         "marcador": "2–0",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
-        "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
       }
     ]
   },
   "equipos": {
-    "actualizado": "14/12/2026 15:42",
+    "actualizado": "14/12/2026 15:48",
     "equipos": [
       {
         "categoria": "Sénior",
