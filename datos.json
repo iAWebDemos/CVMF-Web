@@ -1,6 +1,6 @@
 {
-  "version": "4a2502b8a0a1",
-  "actualizado": "14/12/2026 01:27",
+  "version": "fba1829057bb",
+  "actualizado": "14/12/2026 01:32",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -13,8 +13,7 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
-        "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
       },
       {
         "evento": "CV Manuel de Falla – Encinas Volley C.D.",
@@ -51,7 +50,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "14/12/2026 01:27",
+    "actualizado": "14/12/2026 01:32",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -368,8 +367,7 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
-          "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
         },
         "proximos": [
           {
@@ -380,8 +378,7 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
-            "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
           },
           {
             "evento": "Mgs Seguros CVMF Brenes – Kairós",
