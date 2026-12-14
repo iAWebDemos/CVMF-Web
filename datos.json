@@ -1,6 +1,6 @@
 {
-  "version": "e83d42c5d5d4",
-  "actualizado": "14/12/2026 17:17",
+  "version": "459c383c35f6",
+  "actualizado": "14/12/2026 17:22",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -13,7 +13,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115",
+        "sede": "Centro Deportivo Pino Montano (Sevilla)"
       },
       {
         "evento": "CV Manuel de Falla – Encinas Volley C.D.",
@@ -71,7 +72,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "14/12/2026 17:17",
+    "actualizado": "14/12/2026 17:22",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -210,7 +211,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115",
+          "sede": "Centro Deportivo Pino Montano (Sevilla)"
         },
         "proximos": [
           {
@@ -221,7 +223,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1314&vista=calendario&grupo=91&fase=115",
+            "sede": "Centro Deportivo Pino Montano (Sevilla)"
           },
           {
             "evento": "CV Manuel de Falla – C.D. Adriano",
