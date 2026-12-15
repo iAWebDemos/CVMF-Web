@@ -1,6 +1,6 @@
 {
-  "version": "3bf5c61be837",
-  "actualizado": "15/12/2026 14:32",
+  "version": "afa93b475469",
+  "actualizado": "15/12/2026 14:47",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -23,12 +23,13 @@
         "marcador": "3–0",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=59",
+        "sede": "C.D. Mun. Montequinto · P1 (Dos Hermanas)"
       }
     ]
   },
   "equipos": {
-    "actualizado": "15/12/2026 14:32",
+    "actualizado": "15/12/2026 14:47",
     "equipos": [
       {
         "categoria": "Sénior",
