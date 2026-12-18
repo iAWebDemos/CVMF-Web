@@ -1,6 +1,6 @@
 {
-  "version": "55e335469930",
-  "actualizado": "18/12/2026 16:08",
+  "version": "83843d13260d",
+  "actualizado": "18/12/2026 16:12",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -13,7 +13,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
+        "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
       },
       {
         "evento": "C.V. El Ruedo Arahal_A – Mgs Seguros CVMF Brenes",
@@ -23,7 +24,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+        "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
       },
       {
         "evento": "Cva S – CVMF Brenes Azul",
@@ -33,7 +35,8 @@
         "marcador": "3–0",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
+        "sede": "Pabellon Placido Fernandez Viagas (Alcalá de Guadaíra)"
       },
       {
         "evento": "Mgs Seguros CVMF Brenes – C.V. El Ruedo Arahal_B",
@@ -43,12 +46,13 @@
         "marcador": "2–0",
         "estado": "final",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+        "sede": "Pabellón Cubierto Marina Alabau- Cavaleri · P3 (Mairena del Aljarafe)"
       }
     ]
   },
   "equipos": {
-    "actualizado": "18/12/2026 16:08",
+    "actualizado": "18/12/2026 16:12",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -176,7 +180,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
+          "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
         },
         "proximos": [
           {
@@ -187,7 +192,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
+            "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
           },
           {
             "evento": "F. Cajasol Andalucia Negro – CVMF Brenes Azul",
@@ -365,7 +371,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+          "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
         },
         "proximos": [
           {
@@ -376,7 +383,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1248&vista=calendario&grupo=156&fase=233",
+            "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
           },
           {
             "evento": "Mgs Seguros CVMF Brenes – Kairós",
