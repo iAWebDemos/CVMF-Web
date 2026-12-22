@@ -1,6 +1,6 @@
 {
-  "version": "3ed2281de1d1",
-  "actualizado": "22/12/2026 06:13",
+  "version": "d5451daff3ac",
+  "actualizado": "22/12/2026 06:18",
   "live": {
     "canal": "https://www.youtube.com/@cvmf_brenes/live",
     "fav": "https://www.favoley.net/publico/seccion.php?seccion=directos",
@@ -13,7 +13,8 @@
         "marcador": "",
         "estado": "next",
         "youtube": "",
-        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=119&fase=165"
+        "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=119&fase=165",
+        "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
       },
       {
         "evento": "Sitting Volley Sevilla – Mgs Seguros CVMF Brenes",
@@ -50,7 +51,7 @@
     ]
   },
   "equipos": {
-    "actualizado": "22/12/2026 06:13",
+    "actualizado": "22/12/2026 06:18",
     "equipos": [
       {
         "categoria": "Sénior",
@@ -156,7 +157,8 @@
           "marcador": "",
           "estado": "next",
           "youtube": "",
-          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=119&fase=165"
+          "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=119&fase=165",
+          "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
         },
         "proximos": [
           {
@@ -167,7 +169,8 @@
             "marcador": "",
             "estado": "next",
             "youtube": "",
-            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=119&fase=165"
+            "fav": "https://www.favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=119&fase=165",
+            "sede": "Complejo Polideportivo Raúl Fernández Pavón · P1 (Brenes)"
           },
           {
             "evento": "Kairós – CV Manuel de Falla",
